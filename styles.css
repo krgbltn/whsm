@@ -1,11 +1,26 @@
+
+
 body {
-    background-color: #803939;
-    color: aqua;
+    /*background-color: #803939;*/
+    /*color: aqua;*/
     /*font-size: 25px;*/
     /*font-weight: lighter;*/
     /*font-family: "Agency FB", "cambria" ;*/
-    font: normal 16px "Agency FB";
+    /*font: normal 16px "Agency FB";*/
 
+}
+a {
+    color: black;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+a:active {
+    color: blue;
+}
+a:visited {
+    color: #9e891c;
 }
 
 .avatar {
@@ -21,4 +36,49 @@ body {
     font-weight: bold;
     text-decoration: none;
     text-transform: capitalize;
+
+}
+/*Box Model*/
+.container {
+    max-width: 750px;
+    margin: auto;
+}
+
+.green {
+    background-color: green;
+}
+
+.blue {
+    background-color: blue;
+}
+.social {
+
+    /*padding: 15px 40px;*/
+    /*padding: 15px 20px 25px 40px;*/
+    padding-bottom: 25px;
+    /*border: 5px solid green;*/
+    /*border-bottom-style: dotted;*/
+    /*border-top-width: 15px;*/
+    /*border-right-color: blue;*/
+    margin: 20px;
+}
+
+.contact  h1 {
+text-align: center;
+}
+
+.form-group label {
+display: block;
+    font-size: 14px;
+    color: brown;
+}
+.form-group input {
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    background: transparent;
+    border-bottom: 1px solid #ccc;
+    color: black;
+    padding: 15px 0 10px;
+    outline: none;
 }
